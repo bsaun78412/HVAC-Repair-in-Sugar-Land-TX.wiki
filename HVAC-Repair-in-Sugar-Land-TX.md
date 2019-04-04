@@ -23,10 +23,15 @@ If you’re still experiencing poor airflow, you should call an expert HVAC cont
 Other reasons for poor airflow include:
 
 Thermostat issues
+
 A sluggish fan
+
 Dirty coils
+
 Low refrigerant levels
+
 An old or oversized unit
+
 Allergy Flare-Ups
 
 Most homeowners will notice if they’re experiencing allergy concerns within their home. Many of the allergy illnesses that are present in a home are attributed to their environment and could be a direct cause of air quality control issues derived from the HVAC system.
